@@ -10,18 +10,26 @@
   <link rel="stylesheet" href="universal.css"></head>
 <body>
   <div class="container">
-    <form action="index.html">
-      <input type="submit" value="Home" />
-    </form>
-    <form action="motion.html">
-      <input type="submit" value="Motion Series" />
-    </form>
-    <form action="masterpiece.html">
-      <input type="submit" value="Masterpiece Series" />
-    </form>
-    <form action="esl.html">
-      <input type="submit" value="ESL Series" />
-    </form>
+    <div class="linkContainer">
+      <a class="link" href="index.html">
+        <h2 style="text-align: center">Home</h2>
+      </a>
+  
+      <a class="link"href="motion.html">
+        <img class="link-image" src="assets/textures/buttonIcons/motion.webp" />
+        <h2 style="text-align: center">Motion Series</h2>
+      </a>
+  
+      <a class="link"href="masterpiece.html">
+        <img class="link-image" src="assets/textures/buttonIcons/masterpiece.webp" />
+        <h2 style="text-align: center">Masterpiece Series</h2>
+      </a>
+  
+      <a class="link"href="esl.html">
+        <img class="link-image" src="assets/textures/buttonIcons/esl.webp" />
+        <h2 style="text-align: center">ESL Series</h2>
+      </a>
+    </div>
 
     <p>Neolith</p>
     <model-viewer ar ar-modes="webxr scene-viewer quick-look" autoplay camera-controls shadow-intensity="1" shadow-softness="1" enable-pan auto-rotate src="assets/models/martinlogan/esl/neolith.glb">
